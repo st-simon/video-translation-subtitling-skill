@@ -1,0 +1,11 @@
+/.venv/
+/output/
+/sources/
+/work/
+/*.mp4
+/*.mkv
+/*.mov
+/*.wav
+.DS_Store
+__pycache__/
+*.py[cod]
